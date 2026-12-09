@@ -1,6 +1,6 @@
 "VertexLitGeneric"
 {
-	"$baseTexture" "suit_grn"
+	"$baseTexture" "suit_red"
 	"$bumpmap" "suit_normal"
 // 	"$blendtintbybasealpha" 1
 	"$halflambert" 1
